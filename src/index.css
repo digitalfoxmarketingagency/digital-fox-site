@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-fox-gold: #F7B500;
+  --color-fox-dark: #111111;
+  --color-fox-gray: #2A2A2A;
+  --color-fox-light: #1E1E1E;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F7B500;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #111111;
+  color: #FFFFFF;
+}
+
+body {
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(30, 30, 30, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-gold {
+  background: rgba(247, 181, 0, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(247, 181, 0, 0.15);
+}
+
+.glow-glow {
+  box-shadow: 0 0 30px rgba(247, 181, 0, 0.15);
+}
+
+.glow-glow-strong {
+  box-shadow: 0 0 50px rgba(247, 181, 0, 0.3);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(-2deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 10s ease-in-out infinite;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F7B500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
